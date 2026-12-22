@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.icefishonce",
+  "appName": "IceFishOnce",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
